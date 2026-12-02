@@ -1,10 +1,11 @@
-# Hi, I'm ismirti  :)
+# Hi, I'm ismirti :)
 
 BSc CSIT student at Tribhuvan University, Nepal 🇳🇵
 
-I'm interested in AI/ML and data
+I'm interested in AI/ML and data.
 
-## 🌱 Learning
-Machine Learning
+## 🌱 Currently Exploring
+Generative AI, LLMs, and AI Engineering
 
-##  Connect with me: [LinkedIn](https://www.linkedin.com/in/smriti-bohara-96161633b)
+## 🔗 Connect with me:
+[LinkedIn](https://www.linkedin.com/in/smriti-bohara-96161633b)
